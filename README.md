@@ -81,7 +81,8 @@ Tier-1 repo in the CitrateNetwork federation. Canonical method source: `citrate-
 
 ## License
 
-MIT
+Apache-2.0. See [LICENSE](LICENSE).
+
 ## Open source and access
 
 This repository is public. Citrate is open-core: all launch repositories are public today at [github.com/CitrateNetwork](https://github.com/CitrateNetwork). Infrastructure is licensed under Apache-2.0; the application layer under the Business Source License 1.1 (BUSL-1.1), which converts to Apache-2.0 on its Change Date. Citrate Inc. is the licensor. The private repos of clients and employees stay closed. Full policy: <https://docs.citrate.ai/start/open-source>.
